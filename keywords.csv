@@ -19,6 +19,6 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Abkühlung Lufttemperatur',de,Causes,#ffeb3b,#edd895,1,0.0028639996033192
 'Frosttage',de,Hazard,#a31b1f,#d32f2f,1,0.0012972763764263
 'Eistage',de,Hazard,#a71c1c,#d32f2f,1,0.0009078675064815
-'Heiztage',de,Hazard,#b41a17,#d32f2f,1,0.00057298472766163
+'Heiztage',de,Hazard,#b41a17,#d32f2f,1,0.0005729847276616
 'Verbesserung Energieeffizienz Kältewellen',de,Mitigation,#4a0144,#1b5e20,1,2.992061439716667e-06
-'Emissionen senken Kältewellen',de,Mitigation,#4a0144,#4a0a45,1,1.17373840102772e-06
+'Emissionen senken Kältewellen',de,Mitigation,#4a0144,#4a0a45,1,9.97677640873562e-07
