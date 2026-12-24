@@ -16,9 +16,9 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew
 'Kältewelle Klimakrise',de,Causes,#ffeb3b,#d7e34f,1,0.0039951617586099
 'Jahrhundertwinter',de,Hazard,#b71c1c,#730606,1,0.0030852001029099
 'Kältewelle Klimawandel',de,Causes,#ffeb3b,#ede9c2,1,0.003002077207485
-'Abkühlung Lufttemperatur',de,Causes,#ffeb3b,#edd895,1,0.002069239713398105
+'Abkühlung Lufttemperatur',de,Causes,#ffeb3b,#edd895,1,0.0020692397133981
 'Frosttage',de,Hazard,#a31b1f,#d32f2f,1,0.0012972763764263
 'Eistage',de,Hazard,#a71c1c,#d32f2f,1,0.0009078675064815
 'Heiztage',de,Hazard,#b41a17,#d32f2f,1,0.0004870370185123
 'Verbesserung Energieeffizienz Kältewellen',de,Mitigation,#4a0144,#1b5e20,1,1.5618747719160982e-06
-'Emissionen senken Kältewellen',de,Mitigation,#4a0144,#4a0a45,1,7.208220955311485e-07
+'Emissionen senken Kältewellen',de,Mitigation,#4a0144,#4a0a45,1,6.126987812014762e-07
